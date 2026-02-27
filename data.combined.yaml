@@ -1,0 +1,14 @@
+train:
+- /home/yeshwanth/Downloads/Swimming and Drowning Detection.v1i.yolov8/train/images
+- /home/yeshwanth/Downloads/Swimming-Drowning 2.v1i.yolov8/train/images
+val:
+- /home/yeshwanth/Downloads/Swimming and Drowning Detection.v1i.yolov8/valid/images
+- /home/yeshwanth/Downloads/Swimming-Drowning 2.v1i.yolov8/valid/images
+test:
+- /home/yeshwanth/Downloads/Swimming and Drowning Detection.v1i.yolov8/test/images
+- /home/yeshwanth/Downloads/Swimming-Drowning 2.v1i.yolov8/test/images
+nc: 3
+names:
+- Drowning
+- Person out of water
+- Swimming
